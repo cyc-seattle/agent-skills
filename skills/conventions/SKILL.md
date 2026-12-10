@@ -31,6 +31,13 @@ Every repo, PR, and issue is public.
 - Never write a real person's name, email address, or phone number.
 - Never write a money figure: a fee, a price, a balance, or a budget.
 - Use made-up data in tests, stories, fixtures, and screenshots.
+- Never copy anything out of prod into a repo, a commit, a PR, or an issue. This means record ids, names, contact
+  details, dates of birth, and the money, hours, or counts of real plans, people, or registrations. Prod copies
+  stay public in git history even after a later commit deletes them.
+- A regression test built from a prod bug uses made-up values in the same shape as the prod data. Use uuids like
+  `00000000-0000-4000-8000-000000000001`, names like "Sailor One", `example.com` emails, and 555-01xx phone numbers.
+- A change to specific prod rows is never a migration, a test, or a script in a repo. Use the `change-prod-rows`
+  skill.
 
 ## Secrets
 
