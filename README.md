@@ -2,20 +2,21 @@
 
 Agent skills shared by the cyc-seattle repos. Each skill is a directory under `skills/` with a `SKILL.md` in the [Agent Skills](https://agentskills.io) format.
 
-| Skill               | Use it to                                               |
-| ------------------- | ------------------------------------------------------- |
-| `conventions`       | Follow the rules shared by every cyc-seattle repo       |
-| `technical-writing` | Write prose that ships in a repo                        |
-| `ui-copy`           | Write the words people read in the apps                 |
-| `capture`           | File a GitHub issue with a type, a priority, and a body |
-| `triage`            | Bring the open issues to a consistent, actionable state |
-| `start-session`     | Open a work session and sort each request into a tier   |
-| `design`            | Plan a change in `.plans/`, then post it as an issue    |
-| `implement`         | Hand one scoped change to the `implementer` agent       |
-| `dispatch`          | Brief a worker session that opens its own PR            |
-| `review`            | Review the session diff with the `reviewer` agent       |
-| `end-session`       | Run `mise run ci`, open the PR, and hand off            |
-| `write-feature`     | Write integration scenarios in Gherkin                  |
+| Skill               | Use it to                                                |
+| ------------------- | -------------------------------------------------------- |
+| `conventions`       | Follow the rules shared by every cyc-seattle repo        |
+| `technical-writing` | Write prose that ships in a repo                         |
+| `ui-copy`           | Write the words people read in the apps                  |
+| `capture`           | File a GitHub issue with a type, a priority, and a body  |
+| `triage`            | Bring the open issues to a consistent, actionable state  |
+| `start-session`     | Open a work session and sort each request into a tier    |
+| `design`            | Plan a change in `.plans/`, then post it as an issue     |
+| `implement`         | Hand one scoped change to the `implementer` agent        |
+| `dispatch`          | Brief a worker session that opens its own PR             |
+| `review`            | Review the session diff with the `reviewer` agent        |
+| `end-session`       | Run `mise run ci`, open the PR, and hand off             |
+| `write-feature`     | Write integration scenarios in Gherkin                   |
+| `change-prod-rows`  | Change specific prod rows without putting them in a repo |
 
 ## Sub-agents
 
