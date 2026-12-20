@@ -53,9 +53,35 @@ Never print a secret value to the terminal.
 - Never leave an open question in a PR body or an issue.
 - Record each decision as a comment on the issue it belongs to.
 
+## Schema
+
+The maintainer agrees to every new field, link and dropdown before it's built. Send them as a short plain list.
+
+- Soft delete is a nullable `archived_at` timestamp, set as the collection's archive field. Never a `retired`,
+  `active` or `deleted` flag, or a status value.
+- Name a boolean for the positive case, so true means yes: `included_in_mtdc`, not `excluded_from_mtdc`.
+- Never put data in a name and parse it back out. Store it in its own field. Never put a dimension's values in field
+  names, such as `program_services_cents`: group rows by a field instead.
+- Never copy data to another collection, or into a second field. Give the reader a narrow permission on the original:
+  only the fields it needs, and only the rows.
+- No dropdown unless behavior differs by value. Prefer real types, plain strings, tags, or links.
+- A feature covers behavior, such as who can do what or what a number comes to, not field rules such as which are
+  required.
+
 ## UI changes
 
 Review every UI change at two sizes:
 
 - Laptop: 1440×900
 - Phone: 390×844
+
+Show the maintainer a preview before you open the PR: a wireframe, or screenshots with made-up data. They approve it
+first. A written layout isn't enough.
+
+A mockup shows only what the real screen would show. Explain it in the text beside it, never in notes or captions
+drawn on the screen.
+
+## Finishing
+
+Clean up after yourself. When a change leaves something dead or transitional behind, such as compatibility code, an
+unused secret, or an old pin, removing it is part of the same work, not a follow-up.

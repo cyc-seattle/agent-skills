@@ -13,8 +13,10 @@ rows, ids, or values from prod, use this skill instead.
 
 ## Steps
 
-1. **Write the change outside the repo.** Put the SQL or script in the workplace's `.plans/` or `.review/` folder.
-   Both are git-ignored. Next to each row id and value, write the reason for the change.
+1. **Write the change outside the repo.** Put the SQL or script, its dry runs and their output in a git-ignored
+   scratch folder, `.scratch/<task>/` in the checkout. Next to each row id and value, write the reason for the
+   change. Delete the folder once the task is done. A script worth keeping goes under the repo's `scripts/`, with no
+   prod ids or figures, once the maintainer agrees to it.
 2. **Dry-run it.** Run it in a transaction that ends in `ROLLBACK`. Run it against a restore-drill copy, or
    against prod with a read-only role. Show the before and the after of each row.
 3. **Get approval.** The maintainer approves the exact SQL and the dry-run output. Get this approval for each change.
@@ -23,8 +25,7 @@ rows, ids, or values from prod, use this skill instead.
 5. **Apply it.** The maintainer runs it. An agent runs it only if the maintainer authorizes that agent for that one change.
    Run the whole change in one transaction.
 6. **Record it by kind and count only.** In the PR or issue that needed the change, write what changed in words, such
-   as "moved 2 positions' remaining hours to their areas". Never write the ids, names, or figures. Keep the SQL in
-   the git-ignored folder.
+   as "moved 2 positions' remaining hours to their areas". Never write the ids, names, or figures.
 7. **Keep the code consistent with a rule, not a list.** If the repo's code must stay consistent with the change,
    the code checks a rule that holds on any database. It never holds a list of the changed ids.
 
@@ -43,6 +44,9 @@ COMMIT;
 ```
 
 Do the dry run (step 2) the same way, with `ROLLBACK` in place of `COMMIT`.
+
+In `cyc-seattle/platform`, [`docs/ops.md`](https://cyc-seattle.github.io/platform/ops/) shows how to run it from the prod
+Directus pod.
 
 ## Rules
 
