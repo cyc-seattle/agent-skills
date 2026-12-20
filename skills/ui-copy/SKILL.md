@@ -41,9 +41,9 @@ Prose that ships in a repo, such as docs and comments, follows `technical-writin
 7. **Say what's wrong, then what to do.** A warning or error names the thing that's wrong, in the reader's terms.
    When the fix isn't obvious, the next sentence says what to change and where.
 8. **Lead with the thing it's about.** Start with the offering, the boat, or the person. Not with the rule.
-9. **Numbers have units.** Write "14 sailors", "3 hours", "2 RIBs". Never a bare number. Write "no", not "0", when
+9. **Numbers have units.** Write "14 participants", "3 hours", "2 RIBs". Never a bare number. Write "no", not "0", when
    there are none: "no coach", not "0 coaches".
-10. **Give the numbers that show how far off it is.** "11 sailors, but enough coaches for only 10" tells
+10. **Give the numbers that show how far off it is.** "11 participants, but enough coaches for only 10" tells
     the reader how many coaches short they are.
 11. **One message, one problem.** Do not chain causes with "so" more than once.
 12. **No blame and no alarm.** Do not write "invalid", "illegal", "failed to", or "error:" in front of a message.
@@ -55,8 +55,16 @@ Prose that ships in a repo, such as docs and comments, follows `technical-writin
     maintainer asks for it.
 14. **Buttons say what they do.** Use a verb and its object: "Save draft", "Delete plan". Not "OK", "Submit", or
     "Continue".
-15. **An empty state says what's missing.** "No warnings", "No sailors yet". Do not explain the feature.
+15. **An empty state says what's missing.** "No warnings", "No participants yet". Do not explain the feature.
 16. **Sentence case.** Capitalize only the first word and names: "Save draft", not "Save Draft".
+
+### Terms
+
+17. **Participants, not sailors.** The people in an offering are participants. Not every activity is sailing.
+18. **Calculated, not worked out.** Write "How it's calculated", never "How this was worked out".
+19. **Use the domain's terms.** Use the glossary's term, with no paraphrase of it in a tooltip. Name a report section
+    as the treasurer's workbook or Form 990 would, such as "Revenue and expenses", never a slogan such as "Where the
+    money comes from".
 
 ## Before and after
 
